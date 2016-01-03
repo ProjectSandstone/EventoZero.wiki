@@ -1,1 +1,1 @@
-Welcome to the EventoZero wiki!
+Seja bem-vindo à wiki do projeto **EventoZero**. Aqui você pode aprender sobre como usar a API, configurar o plugin, usar comandos e aprender sobre permissões necessárias. Vale ressaltar que o projeto EventoZero está licenciado sob a GNU General Public License (versão 3) publicada pela [Free Software Foundation](http://fsf.org/).
