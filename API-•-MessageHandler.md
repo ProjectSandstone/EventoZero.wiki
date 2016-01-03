@@ -1,4 +1,3 @@
-# MessageHandler
 Trata-se de uma classe feita para nutrir as necessidades diversas que teremos para processar mensagens nas configurações. Além de um excelente sistema de substituição, possui um sistema que permite que o admin (ou você) use mensagens como lista ou como linha única em mensagens.yml.
 
 ```java
