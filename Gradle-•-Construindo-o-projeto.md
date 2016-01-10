@@ -29,7 +29,9 @@ Agora entre no diretório:
 ## Obtendo dependências
 
 Digite:
+
 `gradle --refresh-dependencies`
+
 E aguarde o download das dependências.
 
 ## Configurando
