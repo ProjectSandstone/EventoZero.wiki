@@ -47,3 +47,4 @@ Digite:
 `gradle`
 
 Após isto ele irá compilar e gerar os arquivos .jar e coloca-los no diretório `repos`
+
