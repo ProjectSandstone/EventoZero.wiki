@@ -2,8 +2,8 @@ Caso você esteja querendo contribuir, ou simplesmente construir sua própria ve
 
 ## Requerimentos
 ##### Java 8 no mínimo
-[Java](http://java.com/pt_BR/) 
-> JDK de preferência (Você pode preferir uma versão de código aberto: [OpenJDK](http://openjdk.java.net/))
+[Java](http://java.com/pt_BR/) (JDK de preferência)
+> Você pode preferir uma versão de código aberto: [OpenJDK](http://openjdk.java.net/)
 
 ##### Sistema de versionamento
 [Git](https://git-scm.com/)
