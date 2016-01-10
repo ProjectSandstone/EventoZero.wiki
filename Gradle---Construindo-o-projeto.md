@@ -1,17 +1,17 @@
 Caso você esteja querendo contribuir, ou simplesmente construir sua própria versão do EventoZero porém não tenha conhecimento sobre Gradle recomendo que leia este manual.
 
 #Requerimentos
-#### Java
+##### Java
 [Java](http://java.com/pt_BR/) 
 > JDK de preferência e recomendamos a versão 8 do Java. (Você pode preferir uma versão de código aberto: [OpenJDK](http://openjdk.java.net/))
 
-#### Sistema de versionamento
+##### Sistema de versionamento
 [Git](https://git-scm.com/)
 
-#### Gerenciador de dependências
+##### Gerenciador de dependências
 [Gradle](http://gradle.org/)
 
-#### Ambiente de desenvolvimento
+##### Ambiente de desenvolvimento
 [IntelliJ](https://www.jetbrains.com/idea/) ou [Eclipse](http://www.eclipse.org/home/index.php)
 
 Não ensinarei aos demais ambientes
